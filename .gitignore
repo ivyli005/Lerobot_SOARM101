@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+dist/
+build/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local / runtime
+*.log
+/tmp/
+.so101_calib*
+
+# Keep calibration out of git (machine-specific)
+# LeRobot stores these under ~/.cache by default anyway
